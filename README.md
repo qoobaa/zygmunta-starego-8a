@@ -7,12 +7,13 @@ A single-file, static 3D website built from the envelope-only SketchUp model. It
 ## What it does
 
 - A full-screen, draggable orthographic view of the complete building envelope.
-- Nine saved views matching the SketchUp scenes: overview, south elevation, roof-off cutaway, three floor **shells**, the 2nd-floor shell axonometric, roof plan and roof axonometric.
+- Nine saved views matching the SketchUp scenes: overview, northeast elevation, roof-off cutaway, three floor **shells**, the 2nd-floor shell axonometric, roof plan and roof axonometric.
 - Five layer switches: roof, ground floor, 1st floor, 2nd floor, and base & notes.
 - Smooth camera transitions, orbit / zoom / pan, fit and zoom buttons, mouse-drag and keyboard shortcuts (`1`–`9`, `+`, `−`).
-- Deep links: `?view=south`, `?view=cutaway`, `?view=groundPlan`, `?view=roofAxo`, etc. The **Share view** button copies the current view URL.
-- An editorial section below the viewer focused on the envelope: **windows, entrance, staircase, roof**. It states plainly what was omitted: apartment partitions, floor finishes, room names and individual flat areas.
-- Four enlarged envelope snapshots: overview, cutaway, south elevation and roof axonometric.
+- Deep links: `?view=northeast`, `?view=cutaway`, `?view=groundPlan`, `?view=roofAxo`, etc. (legacy `?view=south` is accepted as an alias for northeast). The **Share view** button copies the current view URL.
+- An editorial section below the viewer focused on the envelope: **windows, entrance, staircase, roof**.
+- **True-north orientation:** world +X = east, +Y = north. The model and all view labels were globally rotated to match the north-up Google Maps screenshot and OSM footprint. The entrance façade is northeast-facing; the two-window street gable is southeast-facing. The compass in the viewer follows true north. Legacy `?view=south` redirects to `?view=northeast`.
+- Four enlarged envelope snapshots: overview, cutaway, northeast elevation and roof axonometric.
 - A **Download the 3D model (.glb)** link on the page.
 
 ## Scope
