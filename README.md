@@ -20,7 +20,7 @@ A single-file, static, **Polish-language** 3D website built from the envelope-on
 
 ## Scope
 
-Envelope-only: exterior walls, 38 facade windows, entrance door, central staircase, floor slabs, hipped clay-tile roof with 16 rooflights, 1 hatch and 4 capped chimney stacks, display base and title notes. **No apartment floor plans, room finishes, room labels or individual flat areas** appear in the website or its 3D export.
+Envelope-only: exterior walls, 38 facade windows, entrance door, central staircase, floor slabs, hipped clay-tile roof with 16 rooflights, 1 hatch and 6 chimney stacks (4 existing capped masonry stacks plus 2 added gas-heater chimneys with small rain roofs), display base and title notes. **No apartment floor plans, room finishes, room labels or individual flat areas** appear in the website or its 3D export.
 
 ## Files
 
@@ -36,7 +36,7 @@ npm run dev       # local development at http://127.0.0.1:4178
 npm run build     # writes one self-contained web/dist/index.html
 ```
 
-The browser code is in `web/src/main.js`, the editorial layout in `web/index.html`, and the visual system in `web/src/style.css`. The GLB exported from SketchUp is `web/src/assets/building.glb` (663 meshes, 13,882 triangles, 23 materials).
+The browser code is in `web/src/main.js`, the editorial layout in `web/index.html`, and the visual system in `web/src/style.css`. The GLB exported from SketchUp is `web/src/assets/building.glb` (675 meshes, 13,942 triangles, 23 materials).
 
 ## Hosting / sharing
 
