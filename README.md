@@ -1,6 +1,6 @@
 # Zygmunta Starego 8a — interactive building model website
 
-**Live website:** https://qoobaa.github.io/zygmunt-starego-8a/
+**Live website:** https://kubakuzma.com/zygmunt-starego-8a/
 
 A single-file, static 3D website built from the final SketchUp model. It contains no backend, no analytics and no external network dependencies: the GLB geometry, three.js runtime, styles and preview images are all inlined into `index.html`.
 
