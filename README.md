@@ -1,10 +1,12 @@
 # Zygmunta Starego 8a — interactive envelope website
 
-**Live website:** https://kubakuzma.com/zygmunt-starego-8a/
+**Live website:** https://kubakuzma.com/zygmunta-starego-8a/
 
-A single-file, static 3D website built from the envelope-only SketchUp model. It contains no backend, no analytics and no external network dependencies: the GLB geometry, three.js runtime, styles and preview images are all inlined into `index.html`.
+A single-file, static, **Polish-language** 3D website built from the envelope-only SketchUp model. It contains no backend, no analytics and no external network dependencies: the GLB geometry, three.js runtime, styles and preview images are all inlined into `index.html`.
 
 ## What it does
+
+- **Polish interface and editorial copy** (`<html lang="pl">`), including view labels, layer labels, captions, accessibility labels and messages.
 
 - A full-screen, draggable orthographic view of the complete building envelope.
 - Nine saved views matching the SketchUp scenes: overview, northeast elevation, roof-off cutaway, three floor **shells**, the 2nd-floor shell axonometric, roof plan and roof axonometric.
@@ -34,10 +36,10 @@ npm run dev       # local development at http://127.0.0.1:4178
 npm run build     # writes one self-contained web/dist/index.html
 ```
 
-The browser code is in `web/src/main.js`, the editorial layout in `web/index.html`, and the visual system in `web/src/style.css`. The GLB exported from SketchUp is `web/src/assets/building.glb` (647 meshes, 13,690 triangles, 20 materials).
+The browser code is in `web/src/main.js`, the editorial layout in `web/index.html`, and the visual system in `web/src/style.css`. The GLB exported from SketchUp is `web/src/assets/building.glb` (648 meshes, 13,702 triangles, 20 materials).
 
 ## Hosting / sharing
 
-GitHub Pages publishes the `main` branch root of `https://github.com/qoobaa/zygmunt-starego-8a`. No build step runs there: replace `index.html` to update the live site. The site also works from a local file or from any other static host.
+GitHub Pages publishes the `main` branch root of `https://github.com/qoobaa/zygmunta-starego-8a`. No build step runs there: replace `index.html` to update the live site. The site also works from a local file or from any other static host.
 
 `deliverables/website.zip` is a convenience archive of this folder for sending the site as a file.
